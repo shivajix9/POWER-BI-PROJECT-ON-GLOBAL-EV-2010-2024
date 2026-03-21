@@ -1,39 +1,72 @@
-🚗 Global Electric Vehicle Analysis (2010–2035) | Power BI
-An interactive Power BI dashboard project analyzing global Electric Vehicle (EV) trends from 2010 to 2035 using the IEA Global EV dataset. The project explores EV adoption, sales growth, charging infrastructure, and powertrain distribution across different regions to understand the global transition toward sustainable transportation. 
+# 🚗 Global Electric Vehicle Analysis (2010–2035)  
+### Power BI Dashboard Project
 
-📊 Project Highlights
-Analyzed EV sales, EV stock, and EV adoption trends
-Compared regional EV growth (China, Europe, USA, India, Rest of World)
-Studied powertrain adoption (BEV, PHEV, FCEV)
-Explored charging infrastructure growth (fast vs slow charging)
-Built interactive Power BI dashboard with slicers and dynamic visuals
+This project presents an interactive Power BI dashboard analyzing global Electric Vehicle (EV) trends from 2010 to 2035 using the IEA Global EV dataset.
 
-📂 Dataset
-Source: IEA Global EV Data
-Time Range: 2010 – 2035
-Includes both historical and projected EV data. 
-powerBi ppt-Global EV 2010-2024
-Key features analyzed:
-EV Sales
-EV Stock
-Charging Points
-Electricity Demand
-Oil Displacement
-Regional EV Adoption
+The analysis explores EV adoption, sales growth, charging infrastructure, and powertrain distribution to understand the global transition toward sustainable transportation.
 
-📈 Key Insights
-Global EV stock is expected to grow more than 12× by 2035. 
-China dominates the EV market, contributing ~42% of global EV stock. 
-Europe and USA are the next largest EV markets. 
-Battery Electric Vehicles (BEVs) dominate future EV growth.
-EV sales are projected to reach ~287 million vehicles by 2035.
+---
 
-🛠 Tools & Technologies
-Power BI
-Power Query
-Data Visualization
-Data Analysis
+## 📌 Overview
+- Analyzed global EV trends across multiple regions  
+- Studied EV sales, stock, and adoption patterns  
+- Compared regional growth (China, Europe, USA, India, Rest of World)  
+- Built interactive dashboards with filters and slicers  
 
+---
 
+## 📊 Project Highlights
+- 📈 EV sales and stock growth analysis  
+- 🌍 Regional comparison of EV adoption  
+- ⚡ Charging infrastructure analysis (fast vs slow)  
+- 🔋 Powertrain distribution (BEV, PHEV, FCEV)  
+- 📊 Interactive Power BI dashboard  
 
+---
 
+## 📂 Dataset
+- **Source:** IEA Global EV Data  
+- **Time Range:** 2010 – 2035  
+- Includes both historical and projected data  
+
+### 📊 Key Features
+- EV Sales  
+- EV Stock  
+- Charging Points  
+- Electricity Demand  
+- Oil Displacement  
+- Regional Adoption  
+
+---
+
+## 📈 Key Insights
+- Global EV stock is projected to grow **12× by 2035**  
+- China leads the EV market with ~42% share  
+- Europe and USA are the next major markets  
+- **Battery Electric Vehicles (BEVs)** dominate future growth  
+- EV sales are expected to reach **~287 million vehicles by 2035**  
+
+---
+
+## 📊 Dashboard Features
+- Interactive slicers (year, region, vehicle type)  
+- Dynamic charts and comparisons  
+- Trend analysis across time and regions  
+
+---
+
+## 🛠 Tech Stack
+- Power BI  
+- Power Query  
+- Data Visualization  
+- Data Analysis  
+
+---
+
+## ⭐ Project Outcome
+This project demonstrates how data visualization can be used to analyze large-scale trends and generate insights about the future of sustainable transportation.
+
+---
+
+## 🤝 Contribution
+Contributions are welcome!
