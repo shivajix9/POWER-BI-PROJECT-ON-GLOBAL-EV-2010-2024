@@ -34,11 +34,6 @@ Power Query
 Data Visualization
 Data Analysis
 
-👨‍💻 Author
-Shivaji T
-Aspiring AI/ML Engineer | Data Scientist | Data Analyst
-🔗 LinkedIn
-https://www.linkedin.com/in/shivaji-t-293a90373/
 
 
 
